@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Pyrogram session files
+session/
+
+# Environment variables
+.env
+
+# Meeting history (contains personal meeting data)
+history/
+
+# Audio temp files
+*.wav
+*.ogg
+*.pcm
+recordings/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store

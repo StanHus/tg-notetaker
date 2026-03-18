@@ -1,0 +1,22 @@
+[project]
+name = "tg-notetaker"
+version = "0.1.0"
+description = "Telegram group voice chat notetaker — transcribes and summarizes voice chats"
+requires-python = ">=3.11"
+dependencies = [
+    "telethon>=1.40",
+    "py-tgcalls>=2.2",
+    "httpx>=0.27",
+    "click>=8.0",
+    "python-dotenv>=1.0",
+    "pydub>=0.25",
+    "webrtcvad>=2.0.10",
+    "setuptools<81",
+]
+
+[project.scripts]
+tg-notetaker = "tg_notetaker.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
